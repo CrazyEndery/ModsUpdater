@@ -1,0 +1,104 @@
+# Основные API и библиотеки
+fabric-api
+architectury-api
+fabric-language-kotlin
+forge-config-api-port
+fzzy-config
+tcdcommons
+ash-api
+libipn
+owo-lib
+
+# Графика и визуальные улучшения
+sodium
+iris
+continuity
+3dskinlayers
+wavey-capes
+first-person-model
+lambdynamiclights
+visuality
+make_bubbles_pop
+
+# Оптимизация и производительность
+lithium
+entityculling
+c2me-fabric
+cicada
+dynamic-fps
+
+# Интерфейс и HUD
+modmenu
+yacl
+jade
+betterf3
+better-mount-hud
+better-third-person
+better-ping-display-fabric
+chat-heads
+dark-loading-screen
+detail-armor-bar-reconstructed
+dynamiccrosshair
+status-effect-bars
+durability-viewer-updated
+better-advancements
+controlling
+better-stats
+
+# Карты и мини-карты
+xaeros-minimap
+xaeros-world-map
+xaero-zoomout
+xaeroplus
+
+# Анимации и визуальные эффекты
+not-enough-animations
+modelfix
+emotecraft
+chatanimation
+do-a-barrel-roll
+durability-plus
+female-gender
+particle-rain
+particular-reforged
+#hold-my-items
+smooth-scroll
+subtle-effects
+
+# Звук и физика
+presence-footsteps
+sound-physics-remastered
+
+# Утилиты и инструменты
+mouse-tweaks
+shulkerboxtooltip
+searchables
+inventory-profiles-next
+morechathistory
+stack-to-nearby-chests
+whoami
+language-reload
+cherished-worlds
+world-play-time
+rei
+
+# Клиентские моды
+#essential
+bobby
+rrls
+fabrishot
+resourcify
+ping-wheel
+server-country-flags
+#figura
+
+# Прочие моды
+sodium-extra
+appleskin
+zoomify
+clumps
+chunky
+open-parties-and-claims
+entitytexturefeatures
+entity-model-features
+borderless-fullscreen

@@ -8,6 +8,9 @@ tcdcommons
 ash-api
 libipn
 owo-lib
+player-animation-library
+midnightlib
+reeses-sodium-options
 
 # Графика и визуальные улучшения
 sodium
@@ -81,6 +84,7 @@ language-reload
 cherished-worlds
 world-play-time
 rei
+recursiveresources
 
 # Клиентские моды
 #essential
